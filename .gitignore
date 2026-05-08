@@ -1,0 +1,9 @@
+*.vcd
+booth_sim
+sim
+test
+wave
+openlane_work/
+OpenLane/designs/*/runs/
+*.jks
+package-lock.json
