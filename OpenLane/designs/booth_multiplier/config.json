@@ -1,0 +1,12 @@
+{
+    "DESIGN_NAME": "booth_multiplier",
+    "VERILOG_FILES": "designs/booth_multiplier/src/booth_multiplier.v",
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10.0,
+    "FP_SIZING": "absolute",
+    "DIE_AREA": "0 0 300 300",
+    "PL_TARGET_DENSITY": 0.45,
+    "VDD_NETS": ["vccd1"],
+    "GND_NETS": ["vssd1"],
+    "RUN_LINTER": 0
+}

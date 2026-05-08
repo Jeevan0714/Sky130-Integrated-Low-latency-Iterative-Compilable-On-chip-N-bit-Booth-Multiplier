@@ -1,0 +1,8 @@
+
+{
+    "DESIGN_NAME": "lfsr_nfsr_top",
+    "VERILOG_FILES": "designs/lfsr_nfsr/*.v",
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10.0,
+    "FP_CORE_UTIL": 50
+}

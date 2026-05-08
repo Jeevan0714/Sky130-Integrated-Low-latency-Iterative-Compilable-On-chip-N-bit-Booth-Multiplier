@@ -1,9 +1,44 @@
+# Verilog Simulation Outputs and Temp Files
 *.vcd
 booth_sim
 sim
 test
 wave
+*.log
+*.key
+
+# Keystore Files
+*.jks
+
+# Package Files and Node Modules
+package-lock.json
+node_modules/
+
+# Python Caches & Virtual Environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# System-specific Files
+.DS_Store
+Thumbs.db
+*~
+core
+**/core
+
+# OpenLane toolchain files (ignore everything except your custom designs)
+OpenLane/*
+!OpenLane/designs/
+OpenLane/designs/*
+!OpenLane/designs/booth_multiplier/
+!OpenLane/designs/lfsr_nfsr/
+
+# OpenLane and VLSI Work Directories
 openlane_work/
 OpenLane/designs/*/runs/
-*.jks
-package-lock.json
+OpenLane/designs/*/signoff/
+OpenSTA/
